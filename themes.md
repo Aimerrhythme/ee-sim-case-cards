@@ -18,3 +18,9 @@
 | 12 | `three-phase-short-circuit` | 三相短路电流暂态 | done | 非周期分量 |
 | 13 | `pll-grid-sync` | SRF-PLL 锁相 | done | 动态跟踪 |
 | 14 | `pv-mppt-po` | 光伏 MPPT 扰动观察法 | done | 步长取舍 |
+| 15 | `three-phase-bridge-rectifier` | 三相桥式全控整流（触发角 α） | todo | Ud=2.34U₂cosα，阻感负载 |
+| 16 | `buck-voltage-loop` | Buck 变换器电压闭环 PI | todo | 负载阶跃，接上 buck-pwm |
+| 17 | `reactive-compensation` | 并联电容无功补偿 | todo | cosφ 提升与过补偿 |
+| 18 | `induction-motor-dol-start` | 异步电机直接启动 | todo | 启动电流倍数与转矩，接上 motor-vf |
+| 19 | `lc-harmonic-filter` | 单调谐 LC 滤波器抑制 5 次谐波 | todo | 调谐点与品质因数 |
+| 20 | `grid-tie-inverter-pr` | 单相并网逆变器 PR 电流环 | todo | 电流 THD，接上 pll-grid-sync |
