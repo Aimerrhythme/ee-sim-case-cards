@@ -16,5 +16,6 @@
 | 2026-11-23 | `three-phase-short-circuit` | 三相短路电流暂态 | `cases/three-phase-short-circuit/` |
 | 2026-11-25 | `pll-grid-sync` | SRF-PLL 锁相 | `cases/pll-grid-sync/` |
 | 2026-11-27 | `pv-mppt-po` | 光伏 MPPT 扰动观察法 | `cases/pv-mppt-po/` |
+| 2026-12-07 | `three-phase-bridge-rectifier` | 三相桥式全控整流（触发角 α） | `cases/three-phase-bridge-rectifier/` |
 
 <!-- 自动化在此表追加新行，最新在下 -->

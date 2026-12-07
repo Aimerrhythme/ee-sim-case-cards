@@ -281,4 +281,5 @@ PV MPPT perturb & observe (teaching example)
 - 同一个 Boost：[Boost 变换器开环 PWM（boost-pwm）](../boost-pwm/README.md)。那里输入恒压、输出接电阻，`Vo = Vin/(1 − D)`；这里输出恒压、输入接光伏，反过来 `Vpv = (1 − D)·Vbus`。
 - 二阶电路暂态：[RLC 串联阶跃（rlc-series-step）](../rlc-series-step/README.md)。辐照阶跃时 1 ms 的功率尖峰就是 L–Cin 的欠阻尼振荡，PV 的增量电导充当并联阻尼电阻。
 - 并网侧：[SRF-PLL 锁相（pll-grid-sync）](../pll-grid-sync/README.md)。MPPT 决定从光伏取多少功率，后级并网逆变器靠 PLL 的相位把功率送进电网。
-- 上一张卡：[SRF-PLL 锁相（pll-grid-sync）](../pll-grid-sync/README.md)。本卡是主题队列的第 14 条，也是目前最后一条。
+- 上一张卡：[SRF-PLL 锁相（pll-grid-sync）](../pll-grid-sync/README.md)。
+- 下一张卡：[三相桥式全控整流（three-phase-bridge-rectifier）](../three-phase-bridge-rectifier/README.md)。本卡的 Boost 接在恒压母线上；那边用触发角 α 把三相交流收成可调直流，电流连续时 `Ud = 2.34 U₂ cos α`，α > 90° 且带反电势才能把功率倒送回电网。
