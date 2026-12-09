@@ -19,7 +19,7 @@
 | 13 | `pll-grid-sync` | SRF-PLL 锁相 | done | 动态跟踪 |
 | 14 | `pv-mppt-po` | 光伏 MPPT 扰动观察法 | done | 步长取舍 |
 | 15 | `three-phase-bridge-rectifier` | 三相桥式全控整流（触发角 α） | done | Ud=2.34U₂cosα，阻感负载 |
-| 16 | `buck-voltage-loop` | Buck 变换器电压闭环 PI | todo | 负载阶跃，接上 buck-pwm |
+| 16 | `buck-voltage-loop` | Buck 变换器电压闭环 PI | done | 负载阶跃，接上 buck-pwm |
 | 17 | `reactive-compensation` | 并联电容无功补偿 | todo | cosφ 提升与过补偿 |
 | 18 | `induction-motor-dol-start` | 异步电机直接启动 | todo | 启动电流倍数与转矩，接上 motor-vf |
 | 19 | `lc-harmonic-filter` | 单调谐 LC 滤波器抑制 5 次谐波 | todo | 调谐点与品质因数 |
