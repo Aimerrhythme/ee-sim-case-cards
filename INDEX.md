@@ -18,5 +18,5 @@
 | 2026-11-27 | `pv-mppt-po` | 光伏 MPPT 扰动观察法 | `cases/pv-mppt-po/` |
 | 2026-12-07 | `three-phase-bridge-rectifier` | 三相桥式全控整流（触发角 α） | `cases/three-phase-bridge-rectifier/` |
 | 2026-12-09 | `buck-voltage-loop` | Buck 变换器电压闭环 PI | `cases/buck-voltage-loop/` |
-
+| 2026-12-11 | `reactive-compensation` | 并联电容无功补偿 | `cases/reactive-compensation/` |
 <!-- 自动化在此表追加新行，最新在下 -->
