@@ -19,4 +19,5 @@
 | 2026-12-07 | `three-phase-bridge-rectifier` | 三相桥式全控整流（触发角 α） | `cases/three-phase-bridge-rectifier/` |
 | 2026-12-09 | `buck-voltage-loop` | Buck 变换器电压闭环 PI | `cases/buck-voltage-loop/` |
 | 2026-12-11 | `reactive-compensation` | 并联电容无功补偿 | `cases/reactive-compensation/` |
+| 2026-12-14 | `induction-motor-dol-start` | 异步电机直接启动 | `cases/induction-motor-dol-start/` |
 <!-- 自动化在此表追加新行，最新在下 -->
