@@ -20,4 +20,5 @@
 | 2026-12-09 | `buck-voltage-loop` | Buck 变换器电压闭环 PI | `cases/buck-voltage-loop/` |
 | 2026-12-11 | `reactive-compensation` | 并联电容无功补偿 | `cases/reactive-compensation/` |
 | 2026-12-14 | `induction-motor-dol-start` | 异步电机直接启动 | `cases/induction-motor-dol-start/` |
+| 2026-12-16 | `lc-harmonic-filter` | 单调谐 LC 滤波器抑制 5 次谐波 | `cases/lc-harmonic-filter/` |
 <!-- 自动化在此表追加新行，最新在下 -->
