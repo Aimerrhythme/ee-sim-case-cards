@@ -252,3 +252,4 @@ SRF-PLL grid synchronization (teaching example)
 - 三相 / αβ 坐标：[三相 SPWM 逆变器（three-phase-inverter-spwm）](../three-phase-inverter-spwm/README.md)。PLL 输出的 θ̂ 就是并网时调制波的参考相位。
 - 上一张卡：[三相短路电流暂态（three-phase-short-circuit）](../three-phase-short-circuit/README.md)。短路切除、电压暂降往往伴随相位跳变，正是本卡工况 D 的来源。
 - 下一张卡：[光伏 MPPT 扰动观察法（pv-mppt-po）](../pv-mppt-po/README.md)。PLL 负责「往哪个角度送」，MPPT 负责「从光伏取多少功率」，两者一起构成光伏并网逆变器的控制主干。
+- 锁相角送到电流环：[单相并网逆变器 PR 电流环（grid-tie-inverter-pr）](../grid-tie-inverter-pr/README.md)。本卡频率阶跃到 49.5 Hz 后稳态相位误差为 0；那张卡的电流参考就用这个已经锁定的角度，PR 仍调在 50 Hz，用来看电网偏到 ±0.5 Hz 时准 PR 带宽不够会留下的电流误差。
