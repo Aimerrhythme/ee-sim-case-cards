@@ -21,4 +21,5 @@
 | 2026-12-11 | `reactive-compensation` | 并联电容无功补偿 | `cases/reactive-compensation/` |
 | 2026-12-14 | `induction-motor-dol-start` | 异步电机直接启动 | `cases/induction-motor-dol-start/` |
 | 2026-12-16 | `lc-harmonic-filter` | 单调谐 LC 滤波器抑制 5 次谐波 | `cases/lc-harmonic-filter/` |
+| 2026-12-18 | `grid-tie-inverter-pr` | 单相并网逆变器 PR 电流环 | `cases/grid-tie-inverter-pr/` |
 <!-- 自动化在此表追加新行，最新在下 -->
