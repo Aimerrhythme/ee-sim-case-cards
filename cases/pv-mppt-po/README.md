@@ -283,3 +283,7 @@ PV MPPT perturb & observe (teaching example)
 - 并网侧：[SRF-PLL 锁相（pll-grid-sync）](../pll-grid-sync/README.md)。MPPT 决定从光伏取多少功率，后级并网逆变器靠 PLL 的相位把功率送进电网。
 - 上一张卡：[SRF-PLL 锁相（pll-grid-sync）](../pll-grid-sync/README.md)。
 - 下一张卡：[三相桥式全控整流（three-phase-bridge-rectifier）](../three-phase-bridge-rectifier/README.md)。本卡的 Boost 接在恒压母线上；那边用触发角 α 把三相交流收成可调直流，电流连续时 `Ud = 2.34 U₂ cos α`，α > 90° 且带反电势才能把功率倒送回电网。
+
+## 配套实验
+
+先在[光伏发电量实验](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb)比较三种天气下的功率与电量，再回到本案例观察控制步长对追踪过程的影响。[日出力数据](https://github.com/Aimerrhythme/ee-open-data-samples/tree/main/datasets/pv-daily)的间隔为 15 分钟，无法反映开关周期内的暂态。

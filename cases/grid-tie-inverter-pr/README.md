@@ -306,3 +306,9 @@ Single-phase grid-tie inverter QPR current loop (Python)
 - 锁相角从哪来：[SRF-PLL（pll-grid-sync）](../pll-grid-sync/README.md)。本卡的 θ̂ 就是那张卡锁定之后的角度；49.5 Hz 阶跃在那里 20.04 ms 锁住、稳态相位误差为 0，这里才能把频率偏移单独算到 PR 头上。
 - 谐波的无源做法：[单调谐 LC 滤波器（lc-harmonic-filter）](../lc-harmonic-filter/README.md)。那里把 5 次电流从 20 A 分到 4.579 A；本卡用谐振调节器压 3/5/7 次，不装无源支路。
 - 同一套「PI 零点对消极点」：[直流电机 PI 转速环（pi-speed-loop）](../pi-speed-loop/README.md)。那里对消的是机械极点，这里对消的是 rL/L，对象换成 50 Hz 正弦之后 PI 仍然留有稳态误差。
+
+## 配套实验
+
+[谐波测量示例](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) · [THD 公式](https://github.com/Aimerrhythme/ee-cheatsheets/blob/main/sheets/thd.md) · [PWM 载波插图](https://github.com/Aimerrhythme/ee-teaching-figures/tree/main/figures/pwm-carrier)
+
+比较不同案例的 THD 前，先记录各自的谐波上限、时间窗和测量点。在线实验默认统计第 2 到 7 次谐波，不能直接与本案例的 40 次统计值比较。

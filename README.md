@@ -1,5 +1,20 @@
 # ee-sim-case-cards · 电气仿真案例卡
 
+## English quick start
+
+Each [case](INDEX.md) includes a classroom question, circuit parameters, reference curves and implementation notes. Start with the [LC harmonic filter](cases/lc-harmonic-filter/) or the [grid-tie current loop](cases/grid-tie-inverter-pr/). Run the following from this repository's root in a Python environment.
+
+```bash
+python -m pip install -r cases/grid-tie-inverter-pr/python/requirements.txt
+python cases/grid-tie-inverter-pr/python/grid_tie_inverter_pr.py
+```
+
+[Expected curves](cases/grid-tie-inverter-pr/img/grid_tie_inverter_pr_curves.png) · [MATLAB script](cases/grid-tie-inverter-pr/matlab/grid_tie_inverter_pr.m) · [Simulink build guide](cases/grid-tie-inverter-pr/simulink/README.md)
+
+For a shorter exercise, [inspect harmonics in Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) or [compare PV scenarios](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb). The simulation cards use their own circuit models and parameters. The Simulink folders provide construction steps.
+
+## 中文使用说明
+
 面向高职 / 专升本电气类课程的**仿真案例卡**库。每张卡回答「这个仿真**怎么讲**」：目标是什么、怎么接、参数取多少、曲线应该长什么样、学生常在哪报错。
 
 与 [`ee-lab-toolkit`](https://github.com/Aimerrhythme/ee-lab-toolkit) 互补：toolkit 提供**可运行工具**，本仓提供**讲法与案例**。

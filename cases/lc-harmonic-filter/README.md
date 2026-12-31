@@ -313,3 +313,7 @@ Single-tuned LC harmonic filter (Python)
 - 谐波电流从哪里来：[三相桥式全控整流（three-phase-bridge-rectifier）](../three-phase-bridge-rectifier/README.md)
 - 滤波器的基波无功与过补偿：[并联电容无功补偿（reactive-compensation）](../reactive-compensation/README.md)
 - 串联谐振与品质因数的时域表现：[RLC 串联阶跃（rlc-series-step）](../rlc-series-step/README.md)
+
+## 配套实验
+
+先用[公式表](https://github.com/Aimerrhythme/ee-cheatsheets/blob/main/sheets/thd.md)和[电流样本](https://github.com/Aimerrhythme/ee-open-data-samples/tree/main/datasets/harmonic-waveform)完成[谐波实验](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb)，然后比较理想移除五次谐波与本案例的电路分流。两组输入的谐波谱不同，不能把两例的 THD 直接当作同一电路的滤波前后读数。
