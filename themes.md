@@ -23,4 +23,4 @@
 | 17 | `reactive-compensation` | 并联电容无功补偿 | done | cosφ 提升与过补偿 |
 | 18 | `induction-motor-dol-start` | 异步电机直接启动 | done | 启动电流倍数与转矩，接上 motor-vf |
 | 19 | `lc-harmonic-filter` | 单调谐 LC 滤波器抑制 5 次谐波 | done | 调谐点与品质因数 |
-| 20 | `grid-tie-inverter-pr` | 单相并网逆变器 PR 电流环 | todo | 电流 THD，接上 pll-grid-sync |
+| 20 | `grid-tie-inverter-pr` | 单相并网逆变器 PR 电流环 | done | 电流 THD，接上 pll-grid-sync |
