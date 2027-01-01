@@ -24,7 +24,7 @@
 | 18 | `induction-motor-dol-start` | 异步电机直接启动 | done | 启动电流倍数与转矩，接上 motor-vf |
 | 19 | `lc-harmonic-filter` | 单调谐 LC 滤波器抑制 5 次谐波 | done | 调谐点与品质因数 |
 | 20 | `grid-tie-inverter-pr` | 单相并网逆变器 PR 电流环 | done | 电流 THD，接上 pll-grid-sync |
-| 21 | `three-phase-unbalanced-load` | 三相不对称负载的星形连接 | todo | 中性线通断与中性点偏移 |
+| 21 | `three-phase-unbalanced-load` | 三相不对称负载的星形连接 | done | 中性线通断与中性点偏移 |
 | 22 | `transformer-voltage-regulation` | 变压器外特性与效率 | todo | 负载率及功率因数的影响 |
 | 23 | `pv-partial-shading` | 光伏组串局部遮挡 | todo | 旁路二极管与多峰 P-V 曲线，接 pv-mppt-po |
 | 24 | `dc-motor-cascade-control` | 直流电机转速电流双闭环调速 | todo | 电流限幅与负载扰动，接 pi-speed-loop |
